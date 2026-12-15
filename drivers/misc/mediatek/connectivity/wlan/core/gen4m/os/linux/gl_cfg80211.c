@@ -4785,7 +4785,7 @@ int mtk_cfg80211_del_station(struct wiphy *wiphy,
  * \retval WLAN_STATUS_INVALID_LENGTH
  */
 /*----------------------------------------------------------------------------*/
-#if KERNEL_VERSION(6, 4, 0) <= CFG80211_VERSION_CODE
+#if KERNEL_VERSION(6, 1, 0) <= CFG80211_VERSION_CODE
 int
 mtk_cfg80211_tdls_mgmt(struct wiphy *wiphy,
 		       struct net_device *dev, const u8 *peer,
@@ -7369,7 +7369,7 @@ int mtk_cfg_tdls_oper(struct wiphy *wiphy,
 	return mtk_cfg80211_tdls_oper(wiphy, ndev, peer, oper);
 }
 
-#if KERNEL_VERSION(6, 3, 0) <= CFG80211_VERSION_CODE
+#if KERNEL_VERSION(6, 1, 0) <= CFG80211_VERSION_CODE
 int mtk_cfg_tdls_mgmt(struct wiphy *wiphy,
 		      struct net_device *dev, const u8 *peer,
 		      int link_id, u8 action_code, u8 dialog_token,
@@ -7415,7 +7415,7 @@ int mtk_cfg_tdls_mgmt(struct wiphy *wiphy,
 	}
 #endif
 
-#if KERNEL_VERSION(6, 4, 0) <= CFG80211_VERSION_CODE
+#if KERNEL_VERSION(6, 1, 0) <= CFG80211_VERSION_CODE
 	return mtk_cfg80211_tdls_mgmt(wiphy, dev, peer, link_id, action_code,
 			dialog_token, status_code, peer_capability, initiator,
 			buf, len);
